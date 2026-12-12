@@ -6,7 +6,7 @@ An interactive Power BI dashboard analyzing sales performance across categories,
 
 ## Business Problem
 
-Retail sales data is often spread across multiple regions, products, and time periods, making it difficult to get a clear picture of overall business performance. Without a centralized view, tracking total revenue, order volume, and average order value becomes slow and error-prone. This dashboard solves that problem by bringing key sales metrics into one interactive view, so trends and weak areas can be identified quickly.
+Sales data is spread across multiple product categories and time periods, making it difficult to track overall revenue, average transaction value, and customer behavior in one place. This dashboard addresses that gap by consolidating key sales metrics and trends into a single view, so the team can compare categories and understand seasonal peaks more easily.
 
 ## Dashboard Overview
 
