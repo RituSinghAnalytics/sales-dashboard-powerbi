@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing sales performance across categories, customers, and time. Built to surface revenue drivers and seasonal trends for better business decisions.
 
-![Dashboard Overview](dashboard_overview.jpg)
+![Dashboard Overview](dashboard_overview.jpg.jpeg)
 
 ## Business Problem
 
