@@ -2,17 +2,24 @@
 
 An interactive Power BI dashboard analyzing sales performance across categories, customers, and time. Built to surface revenue drivers and seasonal trends for better business decisions.
 
+![Dashboard Overview](dashboard_overview.jpg)
+
 ## Business Problem
-The sales team needed a single view to track revenue, average transaction value, and customer behavior across product categories, and to understand when sales peak during the year.
+
+Retail sales data is often spread across multiple regions, products, and time periods, making it difficult to get a clear picture of overall business performance. Without a centralized view, tracking total revenue, order volume, and average order value becomes slow and error-prone. This dashboard solves that problem by bringing key sales metrics into one interactive view, so trends and weak areas can be identified quickly.
+
+## Dashboard Overview
+
+The dashboard provides a consolidated view of sales performance through key KPI cards and trend analysis. It helps users quickly understand overall revenue, transaction volume, and average order value without manually combining multiple reports.
 
 ## Dataset
-- Transaction-level sales data (customer id, category, date, units sold, revenue)
+- Transaction-level sales data (transaction id, customer id, category, date, units sold, revenue)
 - Categories covered: Clothing, Electronics, Beauty
 
 ## Tools Used
 - **Power BI** — dashboard and visualizations
 - **Power Query** — data cleaning and transformation
-- **DAX** — calculated measures (Total Revenue, Average Transaction Value)
+- **DAX** — calculated measures (Total Revenue, Unique Transactions, Average Transaction Value)
 
 ## KPIs & Measures
 | Metric | Value |
@@ -40,3 +47,4 @@ The sales team needed a single view to track revenue, average transaction value,
 Total Revenue = SUM(Sales[Total sales])
 Unique Transactions = DISTINCTCOUNT(Sales[transaction_id])
 Average Transaction Value = DIVIDE([Total Revenue], [Unique Transactions])
+Unique Customers = DISTINCTCOUNT(Sales[customer_id])
